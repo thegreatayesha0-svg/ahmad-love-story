@@ -1,1 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ahmad & Me ❤️</title>
 
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(#fff0f5, #ffe6eb);
+  scroll-behavior: smooth;
+}
+
+/* SECTIONS */
+section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(60px);
+  transition: 1s;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+h1 {
+  color: #ff4d6d;
+  font-size: 36px;
+}
+
+p {
+  width: 70%;
+  font-size: 18px;
+}
+
+/* IMAGE FRAME */
+.frame {
+  width: 320px;
+  height: 420px;
+  overflow: hidden;
+  border-radius: 20px;
+  margin-top: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* IMAGE SPLIT */
+.frame img {
+  width: 1600px; /* adjust if needed */
+  animation: float 3s ease-in-out infinite;
+}
+
+/* FLOAT EFFECT */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+/* BUTTON */
+.next-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #ff4d6d;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ROW 1 -->
+
+<section>
+<h1>The Drive 🚗</h1>
+<p>Our beautiful day started with a drive together...</p>
+<div class="frame"><img src="love-story.png" style="transform: translate(0px,0px);"></div>
+<a href="#s2" class="next-btn">Next ➡️</a>
+</section>
+
+<section id="s2">
+<h1>Restaurant 🍽️</h1>
+<p>We reached a lovely place...</p>
+<div class="frame"><img src="love-story.png" style="transform: translate(-320px,0px);"></div>
+<a href="#s3" class="next-btn">Next ➡️</a>
+</section>
+
+<section id="s3">
+<h1>Our Meal 🍝</h1>
+<p>Sharing food and laughter...</p>
+<div class="frame"><img src="love-story.png" style="transform: translate(-640px,0px);"></div>
+<a href="#s4" class="next-btn">Next ➡️</a>
+</section>
+
+<section id="s4">
+<h1>Movie Time 🎬</h1>
+<p>I watched you more than the movie ❤️</p>
+<div class="frame"><img src="love-story.png" style="transform: translate(-960px,0px);"></div>
+<a href="#s5" class="next-btn">Next ➡️</a>
+</section>
+
+<section id="s5">
+<h1>Holding Hands 🤝</h1>
+<p>Walking together felt perfect...</p>
+<div class="frame"><img src="love-story.png" style="transform: translate(-1280px,0px);"></div>
+<a href="#s6" class="next-btn">Next ➡️</a>
+</section>
+
+<!-- ROW 2 -->
+
+<section id="s6">
+<h1>Long Drive 🌙</h1>
+<p>The night, the road, just us...</p>
+<div class="frame"><img src="love-story.png" style="transform: translate(0px,-420px);"></div>
+<a href="#s7" class="next-btn">Next ➡️</a>
+</section>
+
+<section id="s7">
+<h1>Sea View 🌊</h1>
+<p>The waves and breeze made it magical...</p>
+<div class="frame"><img src="love-story.png" style="transform: translate(-320px,-420px);"></div>
+<a href="#s8" class="next-btn">Next ➡️</a>
+</section>
+
+<section id="s8">
+<h1>Music 🎶</h1>
+<p>Listening to songs together...</p>
+<div class="frame"><img src="love-story.png" style="transform: translate(-640px,-420px);"></div>
+<a href="#s9" class="next-btn">Next ➡️</a>
+</section>
+
+<section id="s9">
+<h1>Memories ❤️</h1>
+<p>Every moment with you matters...</p>
+<div class="frame"><img src="love-story.png" style="transform: translate(-960px,-420px);"></div>
+<a href="#s10" class="next-btn">Next ➡️</a>
+</section>
+
+<section id="s10">
+<h1>Forever 💍</h1>
+<p>I want a lifetime with you ❤️</p>
+<div class="frame"><img src="love-story.png" style="transform: translate(-1280px,-420px);"></div>
+</section>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+  sections.forEach(sec => {
+    const top = sec.getBoundingClientRect().top;
+    if (top < window.innerHeight - 100) {
+      sec.classList.add("show");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
